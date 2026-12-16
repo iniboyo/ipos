@@ -9,10 +9,10 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:LIS-20261216@ipo-nasdaq-calendar
-DTSTAMP:20261216T053935Z
+DTSTAMP:20261216T164845Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:IPO: LIS - LIS Technologies Inc.
-DESCRIPTION:Price range: $5.00 - $7.00 | Shares offered: 3100000 | Deal size: 18.60M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $6.00 | Shares offered: 3100000 | Deal size: 18.60M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 END:VCALENDAR
