@@ -8,11 +8,19 @@ X-WR-CALDESC:Jadwal IPO NASDAQ, sumber data: stockanalysis.com
 X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:LIS-20261216@ipo-nasdaq-calendar
-DTSTAMP:20261217T045739Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:IPO: LIS - LIS Technologies Inc.
-DESCRIPTION:Price range: $6.00 | Shares offered: 3100000 | Deal size: 18.60M | Source: stockanalysis.com/ipos/calendar
+UID:FFM-20261218@ipo-nasdaq-calendar
+DTSTAMP:20261218T214018Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:IPO: FFM - Fairmount Biotech Opportunities Corp
+DESCRIPTION:Price range: $10.00 | Shares offered: 7500000 | Deal size: 75.00M | Source: stockanalysis.com/ipos/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:LARS-20261218@ipo-nasdaq-calendar
+DTSTAMP:20261218T214018Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:IPO: LARS - Laris Growth Acquisition Corp.
+DESCRIPTION:Price range: $10.00 | Shares offered: 15000000 | Deal size: 150.00M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 END:VCALENDAR
