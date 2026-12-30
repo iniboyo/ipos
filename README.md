@@ -75,3 +75,23 @@ dicari di fungsi `fetch_ipo_table()` / `clean_rows()` pada `scrape.py`.
   datanya sendiri di sumber (GitHub Pages) sudah ter-update tiap 6 jam.
 - Ini murni scraping data publik untuk keperluan personal; gunakan dengan
   wajar dan jangan jalankan lebih sering dari yang perlu.
+
+
+## History & safety
+
+- The existing subscription stays at https://iniboyo.github.io/ipos/ipo_nasdaq.ics.
+- Scheduled updates run every six hours (and on scraper/workflow code changes).
+- IPOs on or before today's New York market date are kept in the feed even
+  when they disappear from the upcoming calendar.
+- A still-upcoming IPO that moves date retains its UID; unchanged events
+  retain their timestamp and do not create unnecessary commits.
+- A recognized empty schedule is normal. Source request failures or unrecognized
+  table schemas keep the last good feed intact and emit a workflow warning.
+  Check the Actions logs if the feed stops receiving new listings.
+- Historical entries are archived scheduled listings; appearance in this calendar
+  is not independent confirmation that an IPO actually completed.
+- The December 30, 2026 repair reintroduced LARS from a prior commit and removed
+  four obsolete scheduled dates for AMRO, SCQC, and FBLL confirmed by the source's
+  completed IPO list. Both recorded dates for PTT were retained pending verification.
+
+Local regression tests: `python -m unittest discover -s tests -v`.

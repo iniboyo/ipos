@@ -4,6 +4,17 @@ on:
   schedule:
     - cron: "0 */6 * * *"
   workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - scrape.py
+      - requirements.txt
+      - .github/workflows/update.yml
+      - tests/**
+
+concurrency:
+  group: ipo-calendar-main
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -11,9 +22,12 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout
         uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
 
       - name: Setup Python
         uses: actions/setup-python@v6
@@ -23,6 +37,9 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Test calendar logic
+        run: python -m unittest discover -s tests -v
+
       - name: Run scraper
         run: python scrape.py
 
@@ -31,5 +48,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add docs/ipo_nasdaq.ics
-          git diff --staged --quiet || git commit -m "Update IPO calendar $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          if git diff --staged --quiet; then
+            echo "Calendar unchanged"
+            exit 0
+          fi
+          git commit -m "Update IPO calendar $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git pull --rebase origin main
           git push

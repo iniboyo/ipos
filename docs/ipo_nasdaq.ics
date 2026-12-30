@@ -13,7 +13,8 @@ DTSTAMP:20260909T033521Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:IPO: PTT - Siyata PTT
-DESCRIPTION:Price range: $7.00 - $7.00 | Shares offered: 6112327 | Deal size: 42.79M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $7.00 - $7.00 | Shares offered: 6112327 | Deal siz
+ e: 42.79M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ETRA-20260918@ipo-nasdaq-calendar
@@ -21,7 +22,8 @@ DTSTAMP:20260919T033715Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:IPO: ETRA - Electra Therapeutics\, Inc.
-DESCRIPTION:Price range: $15.00 | Shares offered: 23300000 | Deal size: 349.50M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $15.00 | Shares offered: 23300000 | Deal size: 349
+ .50M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:HNUC-20260918@ipo-nasdaq-calendar
@@ -29,7 +31,8 @@ DTSTAMP:20260918T034019Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:IPO: HNUC - Holtec Nuclear Corporation
-DESCRIPTION:Price range: $15.00 - $18.00 | Shares offered: 50000000 | Deal size: 825.00M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $15.00 - $18.00 | Shares offered: 50000000 | Deal 
+ size: 825.00M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:LEDR-20260918@ipo-nasdaq-calendar
@@ -37,7 +40,8 @@ DTSTAMP:20260921T034953Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:IPO: LEDR - Leaderâs Advantage Acquisition Corp.
-DESCRIPTION:Price range: $10.00 | Shares offered: 15000000 | Deal size: 150.00M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $10.00 | Shares offered: 15000000 | Deal size: 150
+ .00M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:OIG-20260918@ipo-nasdaq-calendar
@@ -45,15 +49,8 @@ DTSTAMP:20260919T033715Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:IPO: OIG - Orion180 Insurance Group Inc.
-DESCRIPTION:Price range: $12.00 | Shares offered: 20000000 | Deal size: 240.00M | Source: stockanalysis.com/ipos/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:AMRO-20260923@ipo-nasdaq-calendar
-DTSTAMP:20260924T033738Z
-DTSTART;VALUE=DATE:20260923
-DTEND;VALUE=DATE:20260924
-SUMMARY:IPO: AMRO - Amaero Inc.
-DESCRIPTION:Price range: $7.06 - $7.06 | Shares offered: 7456500 | Deal size: 52.64M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $12.00 | Shares offered: 20000000 | Deal size: 240
+ .00M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:LOVI-20260923@ipo-nasdaq-calendar
@@ -61,15 +58,8 @@ DTSTAMP:20260924T033738Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20260924
 SUMMARY:IPO: LOVI - Live Oak Acquisition Corp. VI
-DESCRIPTION:Price range: $10.00 | Shares offered: 20000000 | Deal size: 200.00M | Source: stockanalysis.com/ipos/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:AMRO-20260924@ipo-nasdaq-calendar
-DTSTAMP:20260924T111702Z
-DTSTART;VALUE=DATE:20260924
-DTEND;VALUE=DATE:20260925
-SUMMARY:IPO: AMRO - Amaero Inc.
-DESCRIPTION:Price range: $7.06 - $7.06 | Shares offered: 7456500 | Deal size: 52.64M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $10.00 | Shares offered: 20000000 | Deal size: 200
+ .00M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ADRX-20260925@ipo-nasdaq-calendar
@@ -77,7 +67,8 @@ DTSTAMP:20260926T035858Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
 SUMMARY:IPO: ADRX - ADARx Pharmaceuticals\, Inc.
-DESCRIPTION:Price range: $17.00 | Shares offered: 26250000 | Deal size: 446.25M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $17.00 | Shares offered: 26250000 | Deal size: 446
+ .25M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:BRRK-20260925@ipo-nasdaq-calendar
@@ -85,7 +76,8 @@ DTSTAMP:20260926T035858Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
 SUMMARY:IPO: BRRK - Bluerock Acquisition Corp. II
-DESCRIPTION:Price range: $10.00 | Shares offered: 15000000 | Deal size: 150.00M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $10.00 | Shares offered: 15000000 | Deal size: 150
+ .00M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:RZAI-20260929@ipo-nasdaq-calendar
@@ -93,7 +85,8 @@ DTSTAMP:20261001T044038Z
 DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20260930
 SUMMARY:IPO: RZAI - Roze AI Inc.
-DESCRIPTION:Price range: $8.00 - $8.00 | Shares offered: 18138565 | Deal size: 145.11M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $8.00 - $8.00 | Shares offered: 18138565 | Deal si
+ ze: 145.11M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ACCV-20260930@ipo-nasdaq-calendar
@@ -101,7 +94,8 @@ DTSTAMP:20260930T215753Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:IPO: ACCV - Accelevation Holdings Corp.
-DESCRIPTION:Price range: $18.00 | Shares offered: 30000000 | Deal size: 540.00M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $18.00 | Shares offered: 30000000 | Deal size: 540
+ .00M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:OURA-20260930@ipo-nasdaq-calendar
@@ -109,7 +103,8 @@ DTSTAMP:20260929T121909Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:IPO: OURA - Oura Inc.
-DESCRIPTION:Price range: $40.00 - $44.00 | Shares offered: 50000000 | Deal size: 2.10B | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $40.00 - $44.00 | Shares offered: 50000000 | Deal 
+ size: 2.10B | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:PTT-20260930@ipo-nasdaq-calendar
@@ -117,7 +112,8 @@ DTSTAMP:20260930T215753Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:IPO: PTT - Siyata PTT
-DESCRIPTION:Price range: $7.00 - $7.00 | Shares offered: 6112327 | Deal size: 42.79M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $7.00 - $7.00 | Shares offered: 6112327 | Deal siz
+ e: 42.79M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:PAXG-20261006@ipo-nasdaq-calendar
@@ -125,7 +121,8 @@ DTSTAMP:20261011T043408Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
 SUMMARY:IPO: PAXG - Pine Tree Acquisition Corp.
-DESCRIPTION:Price range: $10.00 | Shares offered: 10000000 | Deal size: 100.00M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $10.00 | Shares offered: 10000000 | Deal size: 100
+ .00M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:AFNX-20261007@ipo-nasdaq-calendar
@@ -133,7 +130,8 @@ DTSTAMP:20261008T125839Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:IPO: AFNX - AfterNext Acquisition I Corp.
-DESCRIPTION:Price range: $10.00 | Shares offered: 10000000 | Deal size: 100.00M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $10.00 | Shares offered: 10000000 | Deal size: 100
+ .00M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:RTSN-20261009@ipo-nasdaq-calendar
@@ -141,7 +139,8 @@ DTSTAMP:20261009T222256Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:IPO: RTSN - Retension Pharmaceuticals\, Inc.
-DESCRIPTION:Price range: $12.00 | Shares offered: 3750000 | Deal size: 45.00M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $12.00 | Shares offered: 3750000 | Deal size: 45.0
+ 0M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:TRXB-20261009@ipo-nasdaq-calendar
@@ -149,7 +148,8 @@ DTSTAMP:20261009T222256Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:IPO: TRXB - TRex Bio\, Inc.
-DESCRIPTION:Price range: $14.00 | Shares offered: 8333334 | Deal size: 116.67M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $14.00 | Shares offered: 8333334 | Deal size: 116.
+ 67M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:FLSC-20261014@ipo-nasdaq-calendar
@@ -157,7 +157,8 @@ DTSTAMP:20261015T033743Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:IPO: FLSC - Frazier Life Sciences Acquisition Corp II
-DESCRIPTION:Price range: $10.00 | Shares offered: 7500000 | Deal size: 75.00M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $10.00 | Shares offered: 7500000 | Deal size: 75.0
+ 0M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:HRIA-20261014@ipo-nasdaq-calendar
@@ -165,7 +166,8 @@ DTSTAMP:20261014T164351Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:IPO: HRIA - Harbour Island Acquisition Corp. I
-DESCRIPTION:Price range: $10.00 | Shares offered: 10000000 | Deal size: 100.00M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $10.00 | Shares offered: 10000000 | Deal size: 100
+ .00M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:AMRO-20261015@ipo-nasdaq-calendar
@@ -173,7 +175,8 @@ DTSTAMP:20261016T033348Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:IPO: AMRO - Amaero Inc.
-DESCRIPTION:Price range: $4.25 | Shares offered: 4705883 | Deal size: 20.00M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $4.25 | Shares offered: 4705883 | Deal size: 20.00
+ M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:IAM-20261015@ipo-nasdaq-calendar
@@ -181,15 +184,8 @@ DTSTAMP:20261016T033348Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:IPO: IAM - Iambic Therapeutics\, Inc.
-DESCRIPTION:Price range: $16.00 | Shares offered: 9375000 | Deal size: 150.00M | Source: stockanalysis.com/ipos/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:SCQC-20261015@ipo-nasdaq-calendar
-DTSTAMP:20261016T033348Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-SUMMARY:IPO: SCQC - SPACCircle Acquisition Corp.
-DESCRIPTION:Price range: $10.00 | Shares offered: 15000000 | Deal size: 150.00M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $16.00 | Shares offered: 9375000 | Deal size: 150.
+ 00M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:CTY-20261016@ipo-nasdaq-calendar
@@ -197,7 +193,8 @@ DTSTAMP:20261017T032341Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:IPO: CTY - City Therapeutics\, Inc.
-DESCRIPTION:Price range: $18.00 | Shares offered: 11111111 | Deal size: 200.00M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $18.00 | Shares offered: 11111111 | Deal size: 200
+ .00M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:TCXB-20261016@ipo-nasdaq-calendar
@@ -205,7 +202,8 @@ DTSTAMP:20261017T032341Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:IPO: TCXB - TCGX Acquisition Corp. II
-DESCRIPTION:Price range: $10.00 | Shares offered: 10000000 | Deal size: 100.00M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $10.00 | Shares offered: 10000000 | Deal size: 100
+ .00M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:DAVI-20261022@ipo-nasdaq-calendar
@@ -213,7 +211,8 @@ DTSTAMP:20261023T034620Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:IPO: DAVI - Davion Healthcare Plc
-DESCRIPTION:Price range: - | Shares offered: 25000000 | Deal size: - | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: - | Shares offered: 25000000 | Deal size: - | Sour
+ ce: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:LYCA-20261023@ipo-nasdaq-calendar
@@ -221,7 +220,8 @@ DTSTAMP:20261024T034035Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:IPO: LYCA - Lycia Therapeutics\, Inc.
-DESCRIPTION:Price range: $18.00 | Shares offered: 17640000 | Deal size: 317.52M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $18.00 | Shares offered: 17640000 | Deal size: 317
+ .52M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:SCQC-20261027@ipo-nasdaq-calendar
@@ -229,7 +229,8 @@ DTSTAMP:20261029T122723Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:IPO: SCQC - SPACCircle Acquisition Corp.
-DESCRIPTION:Price range: $10.00 | Shares offered: 10000000 | Deal size: 100.00M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $10.00 | Shares offered: 10000000 | Deal size: 100
+ .00M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:BHAI-20261029@ipo-nasdaq-calendar
@@ -237,7 +238,8 @@ DTSTAMP:20261030T044715Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:IPO: BHAI - BHAV Acquisition Corp II
-DESCRIPTION:Price range: $10.00 | Shares offered: 10000000 | Deal size: 100.00M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $10.00 | Shares offered: 10000000 | Deal size: 100
+ .00M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:GBC-20261029@ipo-nasdaq-calendar
@@ -245,7 +247,8 @@ DTSTAMP:20261029T223124Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:IPO: GBC - Georgia Banking Company\, Inc.
-DESCRIPTION:Price range: $30.00 | Shares offered: 7074016 | Deal size: 212.22M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $30.00 | Shares offered: 7074016 | Deal size: 212.
+ 22M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ASPE-20261030@ipo-nasdaq-calendar
@@ -253,7 +256,8 @@ DTSTAMP:20261031T043155Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:IPO: ASPE - Aspen Neuroscience\, Inc.
-DESCRIPTION:Price range: $15.00 | Shares offered: 9375000 | Deal size: 140.63M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $15.00 | Shares offered: 9375000 | Deal size: 140.
+ 63M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:BBTX-20261030@ipo-nasdaq-calendar
@@ -261,7 +265,8 @@ DTSTAMP:20261031T043155Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:IPO: BBTX - Bambusa Therapeutics\, Inc.
-DESCRIPTION:Price range: $16.00 | Shares offered: 10555555 | Deal size: 168.89M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $16.00 | Shares offered: 10555555 | Deal size: 168
+ .89M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:RZRA-20261112@ipo-nasdaq-calendar
@@ -269,7 +274,8 @@ DTSTAMP:20261114T052308Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:IPO: RZRA - Rezera Inc.
-DESCRIPTION:Price range: $11.00 - $13.00 | Shares offered: 16666667 | Deal size: 200.00M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $11.00 - $13.00 | Shares offered: 16666667 | Deal 
+ size: 200.00M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ANT-20261119@ipo-nasdaq-calendar
@@ -277,15 +283,8 @@ DTSTAMP:20261120T060753Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:IPO: ANT - Anthropic\, PBC
-DESCRIPTION:Price range: $83.00 | Shares offered: 980000000 | Deal size: 81.34B | Source: stockanalysis.com/ipos/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:FBLL-20261120@ipo-nasdaq-calendar
-DTSTAMP:20261123T061618Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:IPO: FBLL - Football Manager SPAC Inc.
-DESCRIPTION:Price range: $10.00 | Shares offered: 10000000 | Deal size: 100.00M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $83.00 | Shares offered: 980000000 | Deal size: 81
+ .34B | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:RACV-20261202@ipo-nasdaq-calendar
@@ -293,7 +292,8 @@ DTSTAMP:20261203T062956Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:IPO: RACV - Research Alliance Corporation V
-DESCRIPTION:Price range: $10.00 | Shares offered: 6200000 | Deal size: 62.00M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $10.00 | Shares offered: 6200000 | Deal size: 62.0
+ 0M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:FBLL-20261204@ipo-nasdaq-calendar
@@ -301,7 +301,8 @@ DTSTAMP:20261205T063128Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:IPO: FBLL - Football Manager SPAC Inc.
-DESCRIPTION:Price range: $10.00 | Shares offered: 8000000 | Deal size: 80.00M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $10.00 | Shares offered: 8000000 | Deal size: 80.0
+ 0M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:LIS-20261216@ipo-nasdaq-calendar
@@ -309,7 +310,8 @@ DTSTAMP:20261217T045739Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:IPO: LIS - LIS Technologies Inc.
-DESCRIPTION:Price range: $6.00 | Shares offered: 3100000 | Deal size: 18.60M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $6.00 | Shares offered: 3100000 | Deal size: 18.60
+ M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:FFM-20261218@ipo-nasdaq-calendar
@@ -317,5 +319,16 @@ DTSTAMP:20261219T041612Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:IPO: FFM - Fairmount Biotech Opportunities Corp
-DESCRIPTION:Price range: $10.00 | Shares offered: 7500000 | Deal size: 75.00M | Source: stockanalysis.com/ipos/calendar
+DESCRIPTION:Price range: $10.00 | Shares offered: 7500000 | Deal size: 75.0
+ 0M | Source: stockanalysis.com/ipos/calendar
 END:VEVENT
+BEGIN:VEVENT
+UID:LARS-20261218@ipo-nasdaq-calendar
+DTSTAMP:20261221T042844Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:IPO: LARS - Laris Growth Acquisition Corp.
+DESCRIPTION:Price range: $10.00 | Shares offered: 15000000 | Deal size: 150
+ .00M | Source: stockanalysis.com/ipos/calendar
+END:VEVENT
+END:VCALENDAR
