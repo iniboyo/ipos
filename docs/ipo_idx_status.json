@@ -1,0 +1,7 @@
+{
+  "source": "https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data",
+  "source_updated": "2026-12-04",
+  "events": 245,
+  "latest_listing": "2026-12-09",
+  "note": "Third-party snapshot, not guaranteed real-time; cancelled rows excluded."
+}

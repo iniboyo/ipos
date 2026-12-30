@@ -1,0 +1,2950 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//IPO IDX Calendar//e-IPO snapshot//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IPO Indonesia (BEI)
+X-WR-TIMEZONE:Asia/Jakarta
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-WR-CALDESC:IPO BEI | Sumber snapshot Kaggle (fahmirk) | Data diperbarui s
+ umber 2026-12-04 | Bukan feed resmi real-time
+BEGIN:VEVENT
+UID:idx-UNIQ@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20210308
+DTEND;VALUE=DATE:20210309
+SUMMARY:IPO: UNIQ - PT Ulima Nitra Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp118 | Penawaran umum: 2021-03-02 s.d. 2021-03-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-ARCI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20210628
+DTEND;VALUE=DATE:20210629
+SUMMARY:IPO: ARCI - PT Archi Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp750 | Penawaran umum: 2021-06-22 s.d. 2021-06-24 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MASB@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20210630
+DTEND;VALUE=DATE:20210701
+SUMMARY:IPO: MASB - PT Bank Multiarta Sentosa Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp3.360 | Penawaran umum: 2021-06-24 s.d. 2021-06-28 | Status di su
+ mber: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fah
+ mirk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BMHS@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20210706
+DTEND;VALUE=DATE:20210707
+SUMMARY:IPO: BMHS - PT Bundamedik Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp340 | Penawaran umum: 2021-06-30 s.d. 2021-07-02 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-UVCR@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20210727
+DTEND;VALUE=DATE:20210728
+SUMMARY:IPO: UVCR - PT Trimegah Karya Pratama Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2021-07-19 s.d. 2021-07-23 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-HAIS@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20210901
+DTEND;VALUE=DATE:20210902
+SUMMARY:IPO: HAIS - PT Hasnur Internasional Shipping Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp300 | Penawaran umum: 2021-08-24 s.d. 2021-08-30 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-GPSO@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20210906
+DTEND;VALUE=DATE:20210907
+SUMMARY:IPO: GPSO - PT Geoprima Solusi Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp180 | Penawaran umum: 2021-08-30 s.d. 2021-09-02 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-OILS@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20210906
+DTEND;VALUE=DATE:20210907
+SUMMARY:IPO: OILS - PT Indo Oil Perkasa Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp270 | Penawaran umum: 2021-08-31 s.d. 2021-09-02 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MCOL@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20210907
+DTEND;VALUE=DATE:20210908
+SUMMARY:IPO: MCOL - PT Prima Andalan Mandiri Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp1.420 | Penawaran umum: 2021-09-01 s.d. 2021-09-03 | Status di su
+ mber: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fah
+ mirk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-CMNT@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20210908
+DTEND;VALUE=DATE:20210909
+SUMMARY:IPO: CMNT - PT Cemindo Gemilang Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp680 | Penawaran umum: 2021-09-02 s.d. 2021-09-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-GTSI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20210908
+DTEND;VALUE=DATE:20210909
+SUMMARY:IPO: GTSI - PT GTS Internasional Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2021-09-02 s.d. 2021-09-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-RSGK@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20210908
+DTEND;VALUE=DATE:20210909
+SUMMARY:IPO: RSGK - PT Kedoya Adyaraya Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp1.720 | Penawaran umum: 2021-09-02 s.d. 2021-09-06 | Status di su
+ mber: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fah
+ mirk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-RUNS@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20210908
+DTEND;VALUE=DATE:20210909
+SUMMARY:IPO: RUNS - PT Global Sukses Solusi Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp254 | Penawaran umum: 2021-09-02 s.d. 2021-09-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-SBMA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20210908
+DTEND;VALUE=DATE:20210909
+SUMMARY:IPO: SBMA - PT Surya Biru Murni Acetylene Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp180 | Penawaran umum: 2021-09-02 s.d. 2021-09-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-IDEA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20210909
+DTEND;VALUE=DATE:20210910
+SUMMARY:IPO: IDEA - PT Idea Indonesia Akademi Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp140 | Penawaran umum: 2021-09-02 s.d. 2021-09-07 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-KUAS@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20211025
+DTEND;VALUE=DATE:20211026
+SUMMARY:IPO: KUAS - PT ACE OLDFIELDS TBK
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp195 | Penawaran umum: 2021-10-18 s.d. 2021-10-21 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BOBA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20211101
+DTEND;VALUE=DATE:20211102
+SUMMARY:IPO: BOBA - PT Formosa Ingredient Factory Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp280 | Penawaran umum: 2021-10-26 s.d. 2021-10-28 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MTEL@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20211122
+DTEND;VALUE=DATE:20211123
+SUMMARY:IPO: MTEL - PT Dayamitra Telekomunikasi Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp800 | Penawaran umum: 2021-11-16 s.d. 2021-11-18 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BINO@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20211125
+DTEND;VALUE=DATE:20211126
+SUMMARY:IPO: BINO - PT Perma Plasindo Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp138 | Penawaran umum: 2021-11-18 s.d. 2021-11-23 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-DEPO@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20211125
+DTEND;VALUE=DATE:20211126
+SUMMARY:IPO: DEPO - PT Caturkarda Depo Bangunan Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp482 | Penawaran umum: 2021-11-18 s.d. 2021-11-23 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-CMRY@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20211206
+DTEND;VALUE=DATE:20211207
+SUMMARY:IPO: CMRY - PT Cisarua Mountain Dairy Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp3.080 | Penawaran umum: 2021-11-30 s.d. 2021-12-02 | Status di su
+ mber: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fah
+ mirk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-TAYS@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20211206
+DTEND;VALUE=DATE:20211207
+SUMMARY:IPO: TAYS - PT JAYA SWARASA AGUNG TBK
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp360 | Penawaran umum: 2021-11-30 s.d. 2021-12-02 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-WGSH@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20211206
+DTEND;VALUE=DATE:20211207
+SUMMARY:IPO: WGSH - PT Wira Global Solusi Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp140 | Penawaran umum: 2021-11-30 s.d. 2021-12-02 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-WMPP@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20211206
+DTEND;VALUE=DATE:20211207
+SUMMARY:IPO: WMPP - PT Widodo Makmur Perkasa Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp160 | Penawaran umum: 2021-11-30 s.d. 2021-12-02 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-RMKE@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20211207
+DTEND;VALUE=DATE:20211208
+SUMMARY:IPO: RMKE - PT RMK Energy Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp206 | Penawaran umum: 2021-11-30 s.d. 2021-12-03 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-AVIA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20211208
+DTEND;VALUE=DATE:20211209
+SUMMARY:IPO: AVIA - PT Avia Avian Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp930 | Penawaran umum: 2021-12-02 s.d. 2021-12-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-OBMD@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20211208
+DTEND;VALUE=DATE:20211209
+SUMMARY:IPO: OBMD - PT OBM Drilchem Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp180 | Penawaran umum: 2021-12-02 s.d. 2021-12-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-IPPE@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20211209
+DTEND;VALUE=DATE:20211210
+SUMMARY:IPO: IPPE - PT Indo Pureco Pratama Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2021-12-02 s.d. 2021-12-07 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-NASI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20211213
+DTEND;VALUE=DATE:20211214
+SUMMARY:IPO: NASI - PT Wahana Inti Makmur Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp155 | Penawaran umum: 2021-12-07 s.d. 2021-12-09 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BSML@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20211216
+DTEND;VALUE=DATE:20211217
+SUMMARY:IPO: BSML - PT Bintang Samudera Mandiri Lines Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp117 | Penawaran umum: 2021-12-09 s.d. 2021-12-14 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-DRMA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20211220
+DTEND;VALUE=DATE:20211221
+SUMMARY:IPO: DRMA - PT Dharma Polimetal Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp500 | Penawaran umum: 2021-12-13 s.d. 2021-12-16 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-ADMR@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220103
+DTEND;VALUE=DATE:20220104
+SUMMARY:IPO: ADMR - PT Adaro Minerals Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2021-12-27 s.d. 2021-12-29 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-SEMA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220110
+DTEND;VALUE=DATE:20220111
+SUMMARY:IPO: SEMA - PT SEMACOM INTEGRATED TBK
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp180 | Penawaran umum: 2022-01-04 s.d. 2022-01-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-ASLC@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220125
+DTEND;VALUE=DATE:20220126
+SUMMARY:IPO: ASLC - PT Autopedia Sukses Lestari Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp256 | Penawaran umum: 2022-01-19 s.d. 2022-01-21 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-NETV@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220126
+DTEND;VALUE=DATE:20220127
+SUMMARY:IPO: NETV - PT NET VISI MEDIA TBK
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp196 | Penawaran umum: 2022-01-19 s.d. 2022-01-24 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BAUT@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220128
+DTEND;VALUE=DATE:20220129
+SUMMARY:IPO: BAUT - PT Mitra Angkasa Sejahtera Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2022-01-21 s.d. 2022-01-26 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-ENAK@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220208
+DTEND;VALUE=DATE:20220209
+SUMMARY:IPO: ENAK - PT Champ Resto Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp850 | Penawaran umum: 2022-02-02 s.d. 2022-02-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-NTBK@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220209
+DTEND;VALUE=DATE:20220210
+SUMMARY:IPO: NTBK - PT Nusatama Berkah Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2022-02-02 s.d. 2022-02-07 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-ADCP@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220223
+DTEND;VALUE=DATE:20220224
+SUMMARY:IPO: ADCP - PT ADHI COMMUTER PROPERTI TBK
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp130 | Penawaran umum: 2022-02-16 s.d. 2022-02-21 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-SMKM@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220309
+DTEND;VALUE=DATE:20220310
+SUMMARY:IPO: SMKM - PT Sumber Mas Konstruksi Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp264 | Penawaran umum: 2022-03-02 s.d. 2022-03-07 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-NANO@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220310
+DTEND;VALUE=DATE:20220311
+SUMMARY:IPO: NANO - PT Nanotech Indonesia Global Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2022-03-02 s.d. 2022-03-08 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-STAA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220310
+DTEND;VALUE=DATE:20220311
+SUMMARY:IPO: STAA - PT SUMBER TANI AGUNG RESOURCES Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp600 | Penawaran umum: 2022-03-02 s.d. 2022-03-08 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BIKE@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220321
+DTEND;VALUE=DATE:20220322
+SUMMARY:IPO: BIKE - PT Sepeda Bersama Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp170 | Penawaran umum: 2022-03-14 s.d. 2022-03-17 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-WIRG@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220404
+DTEND;VALUE=DATE:20220405
+SUMMARY:IPO: WIRG - PT WIR ASIA Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp168 | Penawaran umum: 2022-03-29 s.d. 2022-03-31 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-SICO@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220408
+DTEND;VALUE=DATE:20220409
+SUMMARY:IPO: SICO - PT Sigma Energy Compressindo Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp230 | Penawaran umum: 2022-04-04 s.d. 2022-04-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-GOTO@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220411
+DTEND;VALUE=DATE:20220412
+SUMMARY:IPO: GOTO - PT GoTo Gojek Tokopedia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp338 | Penawaran umum: 2022-04-01 s.d. 2022-04-07 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-TLDN@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220412
+DTEND;VALUE=DATE:20220413
+SUMMARY:IPO: TLDN - PT Teladan Prima Agro Tbk\,
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp580 | Penawaran umum: 2022-04-04 s.d. 2022-04-08 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MTMH@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220420
+DTEND;VALUE=DATE:20220421
+SUMMARY:IPO: MTMH - PT Murni Sadar Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp1.280 | Penawaran umum: 2022-04-13 s.d. 2022-04-18 | Status di su
+ mber: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fah
+ mirk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-IBOS@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220425
+DTEND;VALUE=DATE:20220426
+SUMMARY:IPO: IBOS - PT Indo Boga Sukses Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2022-04-19 s.d. 2022-04-21 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-WINR@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220425
+DTEND;VALUE=DATE:20220426
+SUMMARY:IPO: WINR - PT Winner Nusantara Jaya Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2022-04-19 s.d. 2022-04-21 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-OLIV@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220517
+DTEND;VALUE=DATE:20220518
+SUMMARY:IPO: OLIV - PT Oscar Mitra Sukses Sejahtera Tbk\,
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2022-05-09 s.d. 2022-05-12 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-ASHA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220527
+DTEND;VALUE=DATE:20220528
+SUMMARY:IPO: ASHA - PT Cilacap Samudera Fishing Industry Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2022-05-19 s.d. 2022-05-24 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-SWID@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220707
+DTEND;VALUE=DATE:20220708
+SUMMARY:IPO: SWID - PT Saraswanti Indoland Development Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp200 | Penawaran umum: 2022-07-01 s.d. 2022-07-05 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-ARKO@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220708
+DTEND;VALUE=DATE:20220709
+SUMMARY:IPO: ARKO - PT Arkora Hydro Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp300 | Penawaran umum: 2022-07-04 s.d. 2022-07-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-CHEM@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220708
+DTEND;VALUE=DATE:20220709
+SUMMARY:IPO: CHEM - PT Chemstar Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp150 | Penawaran umum: 2022-07-04 s.d. 2022-07-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-TRGU@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220708
+DTEND;VALUE=DATE:20220709
+SUMMARY:IPO: TRGU - PT Cerestar Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp210 | Penawaran umum: 2022-07-04 s.d. 2022-07-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-DEWI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220718
+DTEND;VALUE=DATE:20220719
+SUMMARY:IPO: DEWI - PT Dewi Shri Farmindo Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2022-07-12 s.d. 2022-07-14 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-AXIO@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220720
+DTEND;VALUE=DATE:20220721
+SUMMARY:IPO: AXIO - PT Tera Data Indonusa Tbk\,
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp140 | Penawaran umum: 2022-07-14 s.d. 2022-07-18 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-KRYA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220725
+DTEND;VALUE=DATE:20220726
+SUMMARY:IPO: KRYA - PT Bangun Karya Perkasa Jaya Tbk\,
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp125 | Penawaran umum: 2022-07-19 s.d. 2022-07-21 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-HATM@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220726
+DTEND;VALUE=DATE:20220727
+SUMMARY:IPO: HATM - PT HABCO TRANS MARITIMA TBK
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp160 | Penawaran umum: 2022-07-20 s.d. 2022-07-22 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-RCCC@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220802
+DTEND;VALUE=DATE:20220803
+SUMMARY:IPO: RCCC - PT Utama Radar Cahaya Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp135 | Penawaran umum: 2022-07-27 s.d. 2022-07-29 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-GULA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220803
+DTEND;VALUE=DATE:20220804
+SUMMARY:IPO: GULA - PT Aman Agrindo Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp250 | Penawaran umum: 2022-07-28 s.d. 2022-08-01 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-AMMS@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220804
+DTEND;VALUE=DATE:20220805
+SUMMARY:IPO: AMMS - PT Agung Menjangan Mas Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2022-07-29 s.d. 2022-08-02 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-JARR@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220804
+DTEND;VALUE=DATE:20220805
+SUMMARY:IPO: JARR - PT Jhonlin Agro Raya Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp300 | Penawaran umum: 2022-07-29 s.d. 2022-08-02 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-RAFI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220805
+DTEND;VALUE=DATE:20220806
+SUMMARY:IPO: RAFI - PT Sari Kreasi Boga Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp126 | Penawaran umum: 2022-08-01 s.d. 2022-08-03 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-ELPI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220808
+DTEND;VALUE=DATE:20220809
+SUMMARY:IPO: ELPI - PT Pelayaran Nasional Ekalya Purnamasari Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp200 | Penawaran umum: 2022-08-02 s.d. 2022-08-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-EURO@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220808
+DTEND;VALUE=DATE:20220809
+SUMMARY:IPO: EURO - PT Estee Gold Feet Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp70 | Penawaran umum: 2022-08-01 s.d. 2022-08-04 | Status di sumbe
+ r: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmir
+ k (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-KKES@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220808
+DTEND;VALUE=DATE:20220809
+SUMMARY:IPO: KKES - PT Kusuma Kemindo Sentosa Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp105 | Penawaran umum: 2022-08-02 s.d. 2022-08-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MORA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220808
+DTEND;VALUE=DATE:20220809
+SUMMARY:IPO: MORA - PT Mora Telematika Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp396 | Penawaran umum: 2022-08-02 s.d. 2022-08-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BUAH@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220809
+DTEND;VALUE=DATE:20220810
+SUMMARY:IPO: BUAH - PT Segar Kumala Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp388 | Penawaran umum: 2022-08-02 s.d. 2022-08-05 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-KLIN@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220809
+DTEND;VALUE=DATE:20220810
+SUMMARY:IPO: KLIN - PT Klinko Karya Imaji Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2022-08-02 s.d. 2022-08-05 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-TOOL@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220809
+DTEND;VALUE=DATE:20220810
+SUMMARY:IPO: TOOL - PT Rohartindo Nusantara Luas Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp127 | Penawaran umum: 2022-08-02 s.d. 2022-08-05 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-CRAB@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220810
+DTEND;VALUE=DATE:20220811
+SUMMARY:IPO: CRAB - PT Toba Surimi Industries Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp150 | Penawaran umum: 2022-08-02 s.d. 2022-08-08 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MEDS@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220810
+DTEND;VALUE=DATE:20220811
+SUMMARY:IPO: MEDS - PT Hetzer Medical Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp125 | Penawaran umum: 2022-08-02 s.d. 2022-08-08 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-COAL@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20220907
+DTEND;VALUE=DATE:20220908
+SUMMARY:IPO: COAL - PT Black Diamond Resources Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2022-09-01 s.d. 2022-09-05 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BELI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20221108
+DTEND;VALUE=DATE:20221109
+SUMMARY:IPO: BELI - PT Global Digital Niaga Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp450 | Penawaran umum: 2022-11-02 s.d. 2022-11-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BSBK@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20221108
+DTEND;VALUE=DATE:20221109
+SUMMARY:IPO: BSBK - PT Wulandari Bangun Laksana Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2022-11-02 s.d. 2022-11-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-CBUT@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20221108
+DTEND;VALUE=DATE:20221109
+SUMMARY:IPO: CBUT - PT Citra Borneo Utama Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp690 | Penawaran umum: 2022-11-02 s.d. 2022-11-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MKTR@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20221108
+DTEND;VALUE=DATE:20221109
+SUMMARY:IPO: MKTR - PT Menthobi Karyatama Raya Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp120 | Penawaran umum: 2022-11-01 s.d. 2022-11-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-OMED@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20221108
+DTEND;VALUE=DATE:20221109
+SUMMARY:IPO: OMED - PT Jayamas Medica Industri Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp204 | Penawaran umum: 2022-11-02 s.d. 2022-11-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-PRAY@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20221108
+DTEND;VALUE=DATE:20221109
+SUMMARY:IPO: PRAY - PT Famon Awal Bros Sedaya Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp900 | Penawaran umum: 2022-11-01 s.d. 2022-11-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-KDTN@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:IPO: KDTN - PT Puri Sentul Permai Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp150 | Penawaran umum: 2022-11-01 s.d. 2022-11-07 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-PDPP@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:IPO: PDPP - PT Primadaya Plastisindo Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp200 | Penawaran umum: 2022-11-03 s.d. 2022-11-07 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-KETR@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20221110
+DTEND;VALUE=DATE:20221111
+SUMMARY:IPO: KETR - PT Ketrosden Triasmitra Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp300 | Penawaran umum: 2022-11-02 s.d. 2022-11-08 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-ZATA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20221110
+DTEND;VALUE=DATE:20221111
+SUMMARY:IPO: ZATA - PT Bersama Zatta Jaya Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2022-11-02 s.d. 2022-11-08 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-NINE@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20221205
+DTEND;VALUE=DATE:20221206
+SUMMARY:IPO: NINE - PT Techno9 Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp75 | Penawaran umum: 2022-11-28 s.d. 2022-12-01 | Status di sumbe
+ r: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmir
+ k (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MMIX@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20221206
+DTEND;VALUE=DATE:20221207
+SUMMARY:IPO: MMIX - PT Multi Medika Internasional Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp190 | Penawaran umum: 2022-11-30 s.d. 2022-12-02 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-PADA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20221208
+DTEND;VALUE=DATE:20221209
+SUMMARY:IPO: PADA - PT Personel Alih Daya Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2022-12-02 s.d. 2022-12-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-ISAP@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20221209
+DTEND;VALUE=DATE:20221210
+SUMMARY:IPO: ISAP - PT Isra Presisi Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp96 | Penawaran umum: 2022-12-01 s.d. 2022-12-07 | Status di sumbe
+ r: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmir
+ k (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-VTNY@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20221215
+DTEND;VALUE=DATE:20221216
+SUMMARY:IPO: VTNY - PT Venteny Fortuna International Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp360 | Penawaran umum: 2022-12-09 s.d. 2022-12-13 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BEER@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230106
+DTEND;VALUE=DATE:20230107
+SUMMARY:IPO: BEER - PT Jobubu Jarum Minahasa Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp220 | Penawaran umum: 2023-01-02 s.d. 2023-01-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-CBPE@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230106
+DTEND;VALUE=DATE:20230107
+SUMMARY:IPO: CBPE - PT Citra Buana Prasida Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp150 | Penawaran umum: 2023-01-02 s.d. 2023-01-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-ELIT@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230106
+DTEND;VALUE=DATE:20230107
+SUMMARY:IPO: ELIT - PT Data Sinergitama Jaya Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp120 | Penawaran umum: 2023-01-02 s.d. 2023-01-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-SOUL@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230106
+DTEND;VALUE=DATE:20230107
+SUMMARY:IPO: SOUL - PT Mitra Tirta Buwana Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp110 | Penawaran umum: 2023-01-02 s.d. 2023-01-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-CBRE@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230109
+DTEND;VALUE=DATE:20230110
+SUMMARY:IPO: CBRE - PT Cakra Buana Resources Energi Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp108 | Penawaran umum: 2023-01-02 s.d. 2023-01-05 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-SUNI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230109
+DTEND;VALUE=DATE:20230110
+SUMMARY:IPO: SUNI - PT Sunindo Pratama Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp300 | Penawaran umum: 2023-01-02 s.d. 2023-01-05 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-WINE@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230110
+DTEND;VALUE=DATE:20230111
+SUMMARY:IPO: WINE - PT Hatten Bali Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp129 | Penawaran umum: 2023-01-03 s.d. 2023-01-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BMBL@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230111
+DTEND;VALUE=DATE:20230112
+SUMMARY:IPO: BMBL - PT Lavender Bina Cendikia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp188 | Penawaran umum: 2023-01-03 s.d. 2023-01-09 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-PEVE@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230124
+DTEND;VALUE=DATE:20230125
+SUMMARY:IPO: PEVE - PT Penta Valent Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp149 | Penawaran umum: 2023-01-17 s.d. 2023-01-19 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-LAJU@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230127
+DTEND;VALUE=DATE:20230128
+SUMMARY:IPO: LAJU - PT Jasa Berdikari Logistics Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-01-20 s.d. 2023-01-25 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-FWCT@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230201
+DTEND;VALUE=DATE:20230202
+SUMMARY:IPO: FWCT - PT Wijaya Cahaya Timber Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp118 | Penawaran umum: 2023-01-26 s.d. 2023-01-30 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-NAYZ@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230206
+DTEND;VALUE=DATE:20230207
+SUMMARY:IPO: NAYZ - PT Hassana Boga Sejahtera Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-01-31 s.d. 2023-02-02 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-IRSX@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230207
+DTEND;VALUE=DATE:20230208
+SUMMARY:IPO: IRSX - PT Aviana Sinar Abadi Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp101 | Penawaran umum: 2023-02-01 s.d. 2023-02-03 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-CHIP@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230208
+DTEND;VALUE=DATE:20230209
+SUMMARY:IPO: CHIP - PT Pelita Teknologi Global Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp160 | Penawaran umum: 2023-02-02 s.d. 2023-02-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-HALO@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230208
+DTEND;VALUE=DATE:20230209
+SUMMARY:IPO: HALO - PT Haloni Jane Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-02-01 s.d. 2023-02-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-PACK@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230208
+DTEND;VALUE=DATE:20230209
+SUMMARY:IPO: PACK - PT Solusi Kemasan Digital Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp162 | Penawaran umum: 2023-02-02 s.d. 2023-02-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-VAST@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230208
+DTEND;VALUE=DATE:20230209
+SUMMARY:IPO: VAST - PT Vastland Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp108 | Penawaran umum: 2023-02-01 s.d. 2023-02-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-KING@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230216
+DTEND;VALUE=DATE:20230217
+SUMMARY:IPO: KING - PT Hoffmen Cleanindo Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp130 | Penawaran umum: 2023-02-10 s.d. 2023-02-14 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-PGEO@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230224
+DTEND;VALUE=DATE:20230225
+SUMMARY:IPO: PGEO - PT Pertamina Geothermal Energy Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp875 | Penawaran umum: 2023-02-20 s.d. 2023-02-22 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-FUTR@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230227
+DTEND;VALUE=DATE:20230228
+SUMMARY:IPO: FUTR - PT Lini Imaji Kreasi Ekosistem Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-02-21 s.d. 2023-02-23 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-HILL@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230301
+DTEND;VALUE=DATE:20230302
+SUMMARY:IPO: HILL - PT Hillcon Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp1.250 | Penawaran umum: 2023-02-23 s.d. 2023-02-27 | Status di su
+ mber: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fah
+ mirk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BDKR@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230303
+DTEND;VALUE=DATE:20230304
+SUMMARY:IPO: BDKR - PT Berdikari Pondasi Perkasa Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp200 | Penawaran umum: 2023-02-27 s.d. 2023-03-01 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-PTMP@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230306
+DTEND;VALUE=DATE:20230307
+SUMMARY:IPO: PTMP - PT Mitra Pack Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp120 | Penawaran umum: 2023-02-27 s.d. 2023-03-02 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-CUAN@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230308
+DTEND;VALUE=DATE:20230309
+SUMMARY:IPO: CUAN - PT Petrindo Jaya Kreasi Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp220 | Penawaran umum: 2023-03-02 s.d. 2023-03-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-SAGE@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230308
+DTEND;VALUE=DATE:20230309
+SUMMARY:IPO: SAGE - PT Saptausaha Gemilangindah Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-03-02 s.d. 2023-03-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-TRON@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230308
+DTEND;VALUE=DATE:20230309
+SUMMARY:IPO: TRON - PT Teknologi Karya Digital Nusa Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp180 | Penawaran umum: 2023-03-02 s.d. 2023-03-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-NSSS@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230310
+DTEND;VALUE=DATE:20230311
+SUMMARY:IPO: NSSS - PT Nusantara Sawit Sejahtera Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp127 | Penawaran umum: 2023-03-02 s.d. 2023-03-08 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-GTRA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230330
+DTEND;VALUE=DATE:20230331
+SUMMARY:IPO: GTRA - PT Grahaprima Suksesmandiri Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp150 | Penawaran umum: 2023-03-21 s.d. 2023-03-28 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-HAJJ@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230405
+DTEND;VALUE=DATE:20230406
+SUMMARY:IPO: HAJJ - PT Arsy Buana Travelindo Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp140 | Penawaran umum: 2023-03-28 s.d. 2023-04-03 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-PIPA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230410
+DTEND;VALUE=DATE:20230411
+SUMMARY:IPO: PIPA - PT Multi Makmur Lemindo Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp105 | Penawaran umum: 2023-04-03 s.d. 2023-04-05 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-NCKL@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230412
+DTEND;VALUE=DATE:20230413
+SUMMARY:IPO: NCKL - PT Trimegah Bangun Persada Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp1.250 | Penawaran umum: 2023-04-05 s.d. 2023-04-10 | Status di su
+ mber: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fah
+ mirk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-AWAN@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230418
+DTEND;VALUE=DATE:20230419
+SUMMARY:IPO: AWAN - PT Era Digital Media Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-04-12 s.d. 2023-04-14 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MBMA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230418
+DTEND;VALUE=DATE:20230419
+SUMMARY:IPO: MBMA - PT Merdeka Battery Materials Tbk\,
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp795 | Penawaran umum: 2023-04-12 s.d. 2023-04-14 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MENN@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230418
+DTEND;VALUE=DATE:20230419
+SUMMARY:IPO: MENN - PT Menn Teknologi Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp78 | Penawaran umum: 2023-04-12 s.d. 2023-04-14 | Status di sumbe
+ r: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmir
+ k (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-DOOH@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230508
+DTEND;VALUE=DATE:20230509
+SUMMARY:IPO: DOOH - PT Era Media Sejahtera Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-05-02 s.d. 2023-05-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-JATI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230508
+DTEND;VALUE=DATE:20230509
+SUMMARY:IPO: JATI - PT Informasi Teknologi Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-05-02 s.d. 2023-05-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-RAAM@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230508
+DTEND;VALUE=DATE:20230509
+SUMMARY:IPO: RAAM - PT Tripar Multivision Plus Tbk\,
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp234 | Penawaran umum: 2023-05-02 s.d. 2023-05-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-TYRE@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230508
+DTEND;VALUE=DATE:20230509
+SUMMARY:IPO: TYRE - PT King Tire Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp138 | Penawaran umum: 2023-05-02 s.d. 2023-05-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MPXL@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230509
+DTEND;VALUE=DATE:20230510
+SUMMARY:IPO: MPXL - PT MPX Logistics International Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp108 | Penawaran umum: 2023-05-03 s.d. 2023-05-05 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-SMIL@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230512
+DTEND;VALUE=DATE:20230513
+SUMMARY:IPO: SMIL - PT Sarana Mitra Luas Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-05-08 s.d. 2023-05-10 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-KLAS@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230612
+DTEND;VALUE=DATE:20230613
+SUMMARY:IPO: KLAS - PT Pelayaran Kurnia Lautan Semesta Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp146 | Penawaran umum: 2023-06-06 s.d. 2023-06-08 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MAXI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230612
+DTEND;VALUE=DATE:20230613
+SUMMARY:IPO: MAXI - PT Maxindo Karya Anugerah Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-06-06 s.d. 2023-06-08 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-VKTR@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230619
+DTEND;VALUE=DATE:20230620
+SUMMARY:IPO: VKTR - PT VKTR Teknologi Mobilitas Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-06-13 s.d. 2023-06-15 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-RELF@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230622
+DTEND;VALUE=DATE:20230623
+SUMMARY:IPO: RELF - PT Graha Mitra Asia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp90 | Penawaran umum: 2023-06-15 s.d. 2023-06-20 | Status di sumbe
+ r: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmir
+ k (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-AMMN@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230707
+DTEND;VALUE=DATE:20230708
+SUMMARY:IPO: AMMN - PT Amman Mineral Internasional Tbk\,
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp1.695 | Penawaran umum: 2023-07-03 s.d. 2023-07-05 | Status di su
+ mber: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fah
+ mirk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-CRSN@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230710
+DTEND;VALUE=DATE:20230711
+SUMMARY:IPO: CRSN - PT Carsurin Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp125 | Penawaran umum: 2023-07-04 s.d. 2023-07-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-GRPM@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230710
+DTEND;VALUE=DATE:20230711
+SUMMARY:IPO: GRPM - PT Graha Prima Mentari Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp120 | Penawaran umum: 2023-07-04 s.d. 2023-07-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-TGUK@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230710
+DTEND;VALUE=DATE:20230711
+SUMMARY:IPO: TGUK - PT Platinum Wahab Nusantara Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp110 | Penawaran umum: 2023-07-04 s.d. 2023-07-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-WIDI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230710
+DTEND;VALUE=DATE:20230711
+SUMMARY:IPO: WIDI - PT Widiant Jaya Krenindo Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-07-04 s.d. 2023-07-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-INET@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230724
+DTEND;VALUE=DATE:20230725
+SUMMARY:IPO: INET - PT Sinergi Inti Andalan Prima Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp101 | Penawaran umum: 2023-07-17 s.d. 2023-07-20 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MAHA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230725
+DTEND;VALUE=DATE:20230726
+SUMMARY:IPO: MAHA - PT Mandiri Herindo Adiperkasa Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp118 | Penawaran umum: 2023-07-18 s.d. 2023-07-21 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-RMKO@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230731
+DTEND;VALUE=DATE:20230801
+SUMMARY:IPO: RMKO - PT Royaltama Mulia Kontraktorindo Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp450 | Penawaran umum: 2023-07-25 s.d. 2023-07-27 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-CNMA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230802
+DTEND;VALUE=DATE:20230803
+SUMMARY:IPO: CNMA - PT Nusantara Sejahtera Raya Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp270 | Penawaran umum: 2023-07-27 s.d. 2023-07-31 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-FOLK@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230807
+DTEND;VALUE=DATE:20230808
+SUMMARY:IPO: FOLK - PT Multi Garam Utama Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-08-01 s.d. 2023-08-03 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-HBAT@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230807
+DTEND;VALUE=DATE:20230808
+SUMMARY:IPO: HBAT - PT Minahasa Membangun Hebat Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp108 | Penawaran umum: 2023-08-01 s.d. 2023-08-03 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-CYBR@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230808
+DTEND;VALUE=DATE:20230809
+SUMMARY:IPO: CYBR - PT ITSEC Asia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-08-02 s.d. 2023-08-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-ERAL@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230808
+DTEND;VALUE=DATE:20230809
+SUMMARY:IPO: ERAL - PT Sinar Eka Selaras Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp390 | Penawaran umum: 2023-08-02 s.d. 2023-08-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-GRIA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230808
+DTEND;VALUE=DATE:20230809
+SUMMARY:IPO: GRIA - PT Ingria Pratama Capitalindo Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp120 | Penawaran umum: 2023-08-02 s.d. 2023-08-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-PPRI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230808
+DTEND;VALUE=DATE:20230809
+SUMMARY:IPO: PPRI - PT Paperocks Indonesia Tbk\,
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp140 | Penawaran umum: 2023-08-02 s.d. 2023-08-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-HUMI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230809
+DTEND;VALUE=DATE:20230810
+SUMMARY:IPO: HUMI - PT Humpuss Maritim Internasional Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-08-02 s.d. 2023-08-07 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-LMAX@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230809
+DTEND;VALUE=DATE:20230810
+SUMMARY:IPO: LMAX - PT Lupromax Pelumas Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp200 | Penawaran umum: 2023-08-02 s.d. 2023-08-07 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MUTU@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230809
+DTEND;VALUE=DATE:20230810
+SUMMARY:IPO: MUTU - PT Mutuagung Lestari Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp108 | Penawaran umum: 2023-08-02 s.d. 2023-08-07 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MSIE@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230810
+DTEND;VALUE=DATE:20230811
+SUMMARY:IPO: MSIE - PT Multisarana Intan Eduka Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-08-02 s.d. 2023-08-08 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-RSCH@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230828
+DTEND;VALUE=DATE:20230829
+SUMMARY:IPO: RSCH - PT Charlie Hospital Semarang Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp115 | Penawaran umum: 2023-08-22 s.d. 2023-08-24 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BABY@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230907
+DTEND;VALUE=DATE:20230908
+SUMMARY:IPO: BABY - PT Multitrend Indo Tbk\,
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp266 | Penawaran umum: 2023-08-31 s.d. 2023-09-05 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-AEGS@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20230911
+DTEND;VALUE=DATE:20230912
+SUMMARY:IPO: AEGS - PT Anugerah Spareparts Sejahtera Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-09-04 s.d. 2023-09-07 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-IOTF@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20231006
+DTEND;VALUE=DATE:20231007
+SUMMARY:IPO: IOTF - PT Sumber Sinergi Makmur Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-09-29 s.d. 2023-10-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-KOCI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20231006
+DTEND;VALUE=DATE:20231007
+SUMMARY:IPO: KOCI - PT Kokoh Exa Nusantara Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp120 | Penawaran umum: 2023-09-29 s.d. 2023-10-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BREN@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20231009
+DTEND;VALUE=DATE:20231010
+SUMMARY:IPO: BREN - PT Barito Renewables Energy Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp780 | Penawaran umum: 2023-10-03 s.d. 2023-10-05 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-PTPS@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20231009
+DTEND;VALUE=DATE:20231010
+SUMMARY:IPO: PTPS - PT PULAU SUBUR TBK
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp198 | Penawaran umum: 2023-10-03 s.d. 2023-10-05 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-STRK@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20231010
+DTEND;VALUE=DATE:20231011
+SUMMARY:IPO: STRK - PT Lovina Beach Brewery Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-10-03 s.d. 2023-10-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-KOKA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20231011
+DTEND;VALUE=DATE:20231012
+SUMMARY:IPO: KOKA - PT Koka Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp128 | Penawaran umum: 2023-10-03 s.d. 2023-10-09 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-LOPI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20231011
+DTEND;VALUE=DATE:20231012
+SUMMARY:IPO: LOPI - PT Logisticsplus International Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-10-03 s.d. 2023-10-09 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-UDNG@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20231031
+DTEND;VALUE=DATE:20231101
+SUMMARY:IPO: UDNG - PT Agro Bahari Nusantara Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-10-23 s.d. 2023-10-27 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-IKPM@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20231108
+DTEND;VALUE=DATE:20231109
+SUMMARY:IPO: IKPM - PT Ikapharmindo Putramas Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp165 | Penawaran umum: 2023-11-02 s.d. 2023-11-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MSTI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20231108
+DTEND;VALUE=DATE:20231109
+SUMMARY:IPO: MSTI - PT Mastersystem Infotama Tbk\,
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp1.355 | Penawaran umum: 2023-11-02 s.d. 2023-11-06 | Status di su
+ mber: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fah
+ mirk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-RGAS@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20231108
+DTEND;VALUE=DATE:20231109
+SUMMARY:IPO: RGAS - PT Kian Santang Muliatama Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp120 | Penawaran umum: 2023-11-02 s.d. 2023-11-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-AYAM@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20231130
+DTEND;VALUE=DATE:20231201
+SUMMARY:IPO: AYAM - PT Janu Putra Sejahtera Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-11-24 s.d. 2023-11-28 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-SURI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20231207
+DTEND;VALUE=DATE:20231208
+SUMMARY:IPO: SURI - PT Maja Agung Latexindo Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp170 | Penawaran umum: 2023-12-01 s.d. 2023-12-05 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-ASLI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240105
+DTEND;VALUE=DATE:20240106
+SUMMARY:IPO: ASLI - PT Asri Karya Lestari Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2023-12-29 s.d. 2024-01-03 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-CGAS@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240108
+DTEND;VALUE=DATE:20240109
+SUMMARY:IPO: CGAS - PT Citra Nusantara Gemilang Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp338 | Penawaran umum: 2024-01-02 s.d. 2024-01-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-NICE@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240109
+DTEND;VALUE=DATE:20240110
+SUMMARY:IPO: NICE - PT Adhi Kartiko Pratama Tbk\,
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp438 | Penawaran umum: 2024-01-03 s.d. 2024-01-05 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MSJA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240110
+DTEND;VALUE=DATE:20240111
+SUMMARY:IPO: MSJA - PT Multi Spunindo Jaya Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp300 | Penawaran umum: 2024-01-03 s.d. 2024-01-08 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-SMLE@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240110
+DTEND;VALUE=DATE:20240111
+SUMMARY:IPO: SMLE - PT Sinergi Multi Lestarindo Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp175 | Penawaran umum: 2024-01-03 s.d. 2024-01-08 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-ACRO@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240111
+DTEND;VALUE=DATE:20240112
+SUMMARY:IPO: ACRO - PT Samcro Hyosung Adilestari Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp108 | Penawaran umum: 2024-01-03 s.d. 2024-01-09 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MANG@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240111
+DTEND;VALUE=DATE:20240112
+SUMMARY:IPO: MANG - PT Manggung Polahraya Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2024-01-03 s.d. 2024-01-09 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-GRPH@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240118
+DTEND;VALUE=DATE:20240119
+SUMMARY:IPO: GRPH - PT Griptha Putra Persada Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp103 | Penawaran umum: 2024-01-12 s.d. 2024-01-16 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-SMGA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240130
+DTEND;VALUE=DATE:20240131
+SUMMARY:IPO: SMGA - PT Sumber Mineral Global Abadi Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp105 | Penawaran umum: 2024-01-24 s.d. 2024-01-26 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-ALII@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240207
+DTEND;VALUE=DATE:20240208
+SUMMARY:IPO: ALII - PT Ancara Logistics Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp272 | Penawaran umum: 2024-02-01 s.d. 2024-02-05 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MPIX@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240207
+DTEND;VALUE=DATE:20240208
+SUMMARY:IPO: MPIX - PT Mitra Pedagang Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp268 | Penawaran umum: 2024-01-31 s.d. 2024-02-05 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-TOSK@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240207
+DTEND;VALUE=DATE:20240208
+SUMMARY:IPO: TOSK - PT Topindo Solusi Komunika Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp125 | Penawaran umum: 2024-02-01 s.d. 2024-02-05 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-UNTD@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240207
+DTEND;VALUE=DATE:20240208
+SUMMARY:IPO: UNTD - PT Terang Dunia Internusa Tbk\,
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp240 | Penawaran umum: 2024-02-01 s.d. 2024-02-05 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-LIVE@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240212
+DTEND;VALUE=DATE:20240213
+SUMMARY:IPO: LIVE - PT Homeco Victoria Makmur Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp148 | Penawaran umum: 2024-02-02 s.d. 2024-02-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MEJA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240212
+DTEND;VALUE=DATE:20240213
+SUMMARY:IPO: MEJA - PT Harta Djaya Karya Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp103 | Penawaran umum: 2024-01-31 s.d. 2024-02-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MKAP@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240212
+DTEND;VALUE=DATE:20240213
+SUMMARY:IPO: MKAP - PT Multikarya Asia Pasifik Raya Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp115 | Penawaran umum: 2024-02-02 s.d. 2024-02-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-HYGN@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240213
+DTEND;VALUE=DATE:20240214
+SUMMARY:IPO: HYGN - PT Ecocare Indo Pasifik Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp145 | Penawaran umum: 2024-02-01 s.d. 2024-02-07 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BAIK@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240215
+DTEND;VALUE=DATE:20240216
+SUMMARY:IPO: BAIK - PT Bersama Mencapai Puncak Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp278 | Penawaran umum: 2024-02-02 s.d. 2024-02-12 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-VISI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240227
+DTEND;VALUE=DATE:20240228
+SUMMARY:IPO: VISI - PT Satu Visi Putra Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp120 | Penawaran umum: 2024-02-21 s.d. 2024-02-23 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-AREA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240401
+DTEND;VALUE=DATE:20240402
+SUMMARY:IPO: AREA - PT Dunia Virtual Online Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp131 | Penawaran umum: 2024-03-21 s.d. 2024-03-27 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-ATLA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240416
+DTEND;VALUE=DATE:20240417
+SUMMARY:IPO: ATLA - PT Atlantis Subsea Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2024-04-02 s.d. 2024-04-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MHKI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240416
+DTEND;VALUE=DATE:20240417
+SUMMARY:IPO: MHKI - PT Multi Hanna Kreasindo Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp160 | Penawaran umum: 2024-04-02 s.d. 2024-04-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-DATA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240507
+DTEND;VALUE=DATE:20240508
+SUMMARY:IPO: DATA - PT Remala Abadi Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp188 | Penawaran umum: 2024-04-29 s.d. 2024-05-03 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-SOLA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240508
+DTEND;VALUE=DATE:20240509
+SUMMARY:IPO: SOLA - PT Xolare RCR Energy Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp110 | Penawaran umum: 2024-05-02 s.d. 2024-05-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BATR@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240610
+DTEND;VALUE=DATE:20240611
+SUMMARY:IPO: BATR - PT Benteng Api Technic Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp110 | Penawaran umum: 2024-06-03 s.d. 2024-06-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-SPRE@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240703
+DTEND;VALUE=DATE:20240704
+SUMMARY:IPO: SPRE - PT Soraya Berjaya Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp125 | Penawaran umum: 2024-06-27 s.d. 2024-07-01 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-PART@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240705
+DTEND;VALUE=DATE:20240706
+SUMMARY:IPO: PART - PT Cipta Perdana Lancar Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp105 | Penawaran umum: 2024-07-01 s.d. 2024-07-03 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BLES@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240708
+DTEND;VALUE=DATE:20240709
+SUMMARY:IPO: BLES - PT Superior Prima Sukses Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp183 | Penawaran umum: 2024-07-01 s.d. 2024-07-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-GOLF@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240708
+DTEND;VALUE=DATE:20240709
+SUMMARY:IPO: GOLF - PT Intra GolfLink Resorts Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp200 | Penawaran umum: 2024-07-02 s.d. 2024-07-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-ISEA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240708
+DTEND;VALUE=DATE:20240709
+SUMMARY:IPO: ISEA - PT Indo American Seafoods Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp250 | Penawaran umum: 2024-07-01 s.d. 2024-07-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-GUNA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240709
+DTEND;VALUE=DATE:20240710
+SUMMARY:IPO: GUNA - PT\, Gunanusa Eramandiri Tbk\,
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp150 | Penawaran umum: 2024-07-02 s.d. 2024-07-05 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-LABS@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240710
+DTEND;VALUE=DATE:20240711
+SUMMARY:IPO: LABS - PT UBC Medical Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp102 | Penawaran umum: 2024-07-02 s.d. 2024-07-08 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-DOSS@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240807
+DTEND;VALUE=DATE:20240808
+SUMMARY:IPO: DOSS - PT Global Sukses Digital Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp135 | Penawaran umum: 2024-08-01 s.d. 2024-08-05 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-NEST@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240808
+DTEND;VALUE=DATE:20240809
+SUMMARY:IPO: NEST - PT Esta Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp200 | Penawaran umum: 2024-08-01 s.d. 2024-08-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-GWAA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20240912
+DTEND;VALUE=DATE:20240913
+SUMMARY:IPO: GWAA - PT Golden Westindo Artajaya Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Status di 
+ sumber: Offering | Sumber snapshot: e-IPO Indonesia Data - Investment oleh
+  fahmirk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-PTMR@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20241008
+DTEND;VALUE=DATE:20241009
+SUMMARY:IPO: PTMR - PT Master Print Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp128 | Penawaran umum: 2024-10-02 s.d. 2024-10-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-VERN@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20241008
+DTEND;VALUE=DATE:20241009
+SUMMARY:IPO: VERN - PT Verona Indah Pictures Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp195 | Penawaran umum: 2024-10-02 s.d. 2024-10-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-DAAZ@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20241111
+DTEND;VALUE=DATE:20241112
+SUMMARY:IPO: DAAZ - PT Daaz Bara Lestari Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp880 | Penawaran umum: 2024-11-01 s.d. 2024-11-07 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BOAT@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20241112
+DTEND;VALUE=DATE:20241113
+SUMMARY:IPO: BOAT - PT NEWPORT MARINE SERVICES TBK
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2024-11-04 s.d. 2024-11-08 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-NAIK@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20241113
+DTEND;VALUE=DATE:20241114
+SUMMARY:IPO: NAIK - PT Adiwarna Anugerah Abadi Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp107 | Penawaran umum: 2024-11-07 s.d. 2024-11-11 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-AADI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20241205
+DTEND;VALUE=DATE:20241206
+SUMMARY:IPO: AADI - PT Adaro Andalan Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp5.550 | Penawaran umum: 2024-11-29 s.d. 2024-12-03 | Status di su
+ mber: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fah
+ mirk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MDIY@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20241219
+DTEND;VALUE=DATE:20241220
+SUMMARY:IPO: MDIY - PT Daya Intiguna Yasa Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp1.650 | Penawaran umum: 2024-12-13 s.d. 2024-12-17 | Status di su
+ mber: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fah
+ mirk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-KSIX@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250108
+DTEND;VALUE=DATE:20250109
+SUMMARY:IPO: KSIX - PT Kentanix Supra International Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp452 | Penawaran umum: 2025-01-02 s.d. 2025-01-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-RATU@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250108
+DTEND;VALUE=DATE:20250109
+SUMMARY:IPO: RATU - PT Raharja Energi Cepu Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp1.150 | Penawaran umum: 2025-01-02 s.d. 2025-01-06 | Status di su
+ mber: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fah
+ mirk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-YOII@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250108
+DTEND;VALUE=DATE:20250109
+SUMMARY:IPO: YOII - PT Asuransi Digital Bersama Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2025-01-02 s.d. 2025-01-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BRRC@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250109
+DTEND;VALUE=DATE:20250110
+SUMMARY:IPO: BRRC - PT Raja Roti Cemerlang Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp210 | Penawaran umum: 2025-01-03 s.d. 2025-01-07 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-HGII@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250109
+DTEND;VALUE=DATE:20250110
+SUMMARY:IPO: HGII - PT Hero Global Investment Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp200 | Penawaran umum: 2025-01-03 s.d. 2025-01-07 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-CBDK@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250113
+DTEND;VALUE=DATE:20250114
+SUMMARY:IPO: CBDK - PT Bangun Kosambi Sukses Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp4.060 | Penawaran umum: 2025-01-03 s.d. 2025-01-09 | Status di su
+ mber: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fah
+ mirk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-DGWG@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250113
+DTEND;VALUE=DATE:20250114
+SUMMARY:IPO: DGWG - PT Delta Giri Wacana Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp230 | Penawaran umum: 2025-01-03 s.d. 2025-01-09 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-OBAT@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250113
+DTEND;VALUE=DATE:20250114
+SUMMARY:IPO: OBAT - PT Brigit Biofarmaka Teknologi Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp350 | Penawaran umum: 2025-01-03 s.d. 2025-01-09 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-KAQI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250310
+DTEND;VALUE=DATE:20250311
+SUMMARY:IPO: KAQI - PT Jantra Grupo Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp118 | Penawaran umum: 2025-03-04 s.d. 2025-03-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MINE@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250310
+DTEND;VALUE=DATE:20250311
+SUMMARY:IPO: MINE - PT Sinar Terang Mandiri Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp216 | Penawaran umum: 2025-03-04 s.d. 2025-03-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-YUPI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250325
+DTEND;VALUE=DATE:20250326
+SUMMARY:IPO: YUPI - PT Yupi Indo Jelly Gum Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp2.390 | Penawaran umum: 2025-03-19 s.d. 2025-03-21 | Status di su
+ mber: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fah
+ mirk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-FORE@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250414
+DTEND;VALUE=DATE:20250415
+SUMMARY:IPO: FORE - PT Fore Kopi Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp188 | Penawaran umum: 2025-04-08 s.d. 2025-04-10 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MDLA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250415
+DTEND;VALUE=DATE:20250416
+SUMMARY:IPO: MDLA - PT Medela Potentia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp188 | Penawaran umum: 2025-03-27 s.d. 2025-04-11 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-DKHH@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250508
+DTEND;VALUE=DATE:20250509
+SUMMARY:IPO: DKHH - PT Cipta Sarana Medika Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp132 | Penawaran umum: 2025-05-02 s.d. 2025-05-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-ASPR@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250708
+DTEND;VALUE=DATE:20250709
+SUMMARY:IPO: ASPR - PT Asia Pramulia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp124 | Penawaran umum: 2025-07-02 s.d. 2025-07-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-PSAT@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250708
+DTEND;VALUE=DATE:20250709
+SUMMARY:IPO: PSAT - PT Pancaran Samudera Transport Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp900 | Penawaran umum: 2025-07-02 s.d. 2025-07-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-CDIA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250709
+DTEND;VALUE=DATE:20250710
+SUMMARY:IPO: CDIA - PT Chandra Daya Investasi Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp190 | Penawaran umum: 2025-07-02 s.d. 2025-07-07 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-COIN@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250709
+DTEND;VALUE=DATE:20250710
+SUMMARY:IPO: COIN - PT Indokripto Koin Semesta Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp100 | Penawaran umum: 2025-07-02 s.d. 2025-07-07 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BLOG@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250710
+DTEND;VALUE=DATE:20250711
+SUMMARY:IPO: BLOG - PT Trimitra Trans Persada Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp250 | Penawaran umum: 2025-07-02 s.d. 2025-07-08 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-CHEK@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250710
+DTEND;VALUE=DATE:20250711
+SUMMARY:IPO: CHEK - PT Diastika Biotekindo Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp128 | Penawaran umum: 2025-07-02 s.d. 2025-07-08 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-MERI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250710
+DTEND;VALUE=DATE:20250711
+SUMMARY:IPO: MERI - PT Merry Riana Edukasi Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp128 | Penawaran umum: 2025-07-02 s.d. 2025-07-08 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-PMUI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250710
+DTEND;VALUE=DATE:20250711
+SUMMARY:IPO: PMUI - PT Prima Multi Usaha Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp180 | Penawaran umum: 2025-07-02 s.d. 2025-07-08 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-EMAS@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20250923
+DTEND;VALUE=DATE:20250924
+SUMMARY:IPO: EMAS - PT Merdeka Gold Resources Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp2.880 | Penawaran umum: 2025-09-17 s.d. 2025-09-19 | Status di su
+ mber: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fah
+ mirk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-PJHB@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20251106
+DTEND;VALUE=DATE:20251107
+SUMMARY:IPO: PJHB - PT Pelayaran Jaya Hidup Baru Tbk.
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp330 | Penawaran umum: 2025-10-31 s.d. 2025-11-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-RLCO@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20251208
+DTEND;VALUE=DATE:20251209
+SUMMARY:IPO: RLCO - PT Abadi Lestari Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp168 | Penawaran umum: 2025-12-02 s.d. 2025-12-04 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-SUPA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20251217
+DTEND;VALUE=DATE:20251218
+SUMMARY:IPO: SUPA - PT Super Bank Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp635 | Penawaran umum: 2025-12-10 s.d. 2025-12-15 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-WBSA@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:IPO: WBSA - PT BSA Logistics Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp168 | Penawaran umum: 2026-04-02 s.d. 2026-04-08 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-JECX@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
+SUMMARY:IPO: JECX - PT Nitrasanata Dharma Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp1.250 | Penawaran umum: 2026-07-01 s.d. 2026-07-03 | Status di su
+ mber: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fah
+ mirk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-JELI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
+SUMMARY:IPO: JELI - PT Niramas Utama Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp900 | Penawaran umum: 2026-07-01 s.d. 2026-07-03 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BACH@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20260708
+DTEND;VALUE=DATE:20260709
+SUMMARY:IPO: BACH - PT Bach Multi Global Tbk.
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp442 | Penawaran umum: 2026-07-02 s.d. 2026-07-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-EMMI@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20260708
+DTEND;VALUE=DATE:20260709
+SUMMARY:IPO: EMMI - PT ESA MEDIKA MANDIRI TBK
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp470 | Penawaran umum: 2026-07-02 s.d. 2026-07-06 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-PRDL@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20260709
+DTEND;VALUE=DATE:20260710
+SUMMARY:IPO: PRDL - PT Prodia Diagnostic Line Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp120 | Penawaran umum: 2026-07-01 s.d. 2026-07-07 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-RANS@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260711
+SUMMARY:IPO: RANS - PT Rans Entertainmen Indonesia Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp170 | Penawaran umum: 2026-07-02 s.d. 2026-07-08 | Status di sumb
+ er: Closed | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fahmi
+ rk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+BEGIN:VEVENT
+UID:idx-BUAT@ipo-calendar
+DTSTAMP:20261230T143722Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:IPO: BUAT - PT Bumi Atsiri Prima Tbk
+DESCRIPTION:Jadwal pencatatan saham (listing)\; dapat berubah. | Harga pena
+ waran: Rp168 | Penawaran umum: 2026-12-01 s.d. 2026-12-07 | Status di sumb
+ er: Offering | Sumber snapshot: e-IPO Indonesia Data - Investment oleh fah
+ mirk (Kaggle)\, bukan feed resmi real-time.
+URL:https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data
+END:VEVENT
+END:VCALENDAR

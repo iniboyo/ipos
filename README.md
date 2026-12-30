@@ -95,3 +95,25 @@ dicari di fungsi `fetch_ipo_table()` / `clean_rows()` pada `scrape.py`.
   completed IPO list. Both recorded dates for PTT were retained pending verification.
 
 Local regression tests: `python -m unittest discover -s tests -v`.
+
+## IPO Indonesia (BEI / IDX) — separate subscription
+
+Subscribe to https://iniboyo.github.io/ipos/ipo_idx.ics (independent of the NASDAQ feed).
+
+The Indonesia calendar contains all-day listing dates, with offer prices and
+public offering periods when available. It retains historical scheduled IPOs,
+updates a ticker's listing date without changing its UID, and excludes
+cancelled/undated listings. It checks for an updated snapshot every six hours,
+independently of the NASDAQ workflow; failed fetches leave the last valid feed intact.
+
+**Data freshness:** this is a provisional third-party snapshot feed, not the
+official real-time e-IPO/IDX feed. The official endpoints were inaccessible
+during setup. Source: [e-IPO Indonesia Data - Investment](https://www.kaggle.com/datasets/fahmirk/e-ipo-realtime-data)
+by fahmirk on Kaggle. The timestamp and number of archived events are published at
+https://iniboyo.github.io/ipos/ipo_idx_status.json. If the upstream snapshot is
+more than seven days old, the workflow logs a warning. New IPOs will appear
+only when the upstream dataset is updated. Historical listing dates are as
+reported by the dataset; coverage may be incomplete and dates may be revised.
+The derived calendar data is attributed to the source and made available under
+the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/);
+the source dataset's original content rights remain with the original authors.
